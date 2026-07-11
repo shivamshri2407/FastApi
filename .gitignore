@@ -1,0 +1,17 @@
+# Virtual environment
+fastapienv/
+
+# Python cache
+__pycache__/
+
+# SQLite databases
+*.db
+
+# Environment variables
+.env
+
+# Pytest
+.pytest_cache/
+
+# VS Code
+.vscode/
